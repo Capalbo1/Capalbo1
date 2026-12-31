@@ -1,6 +1,7 @@
 # Olá, eu sou o Gustavo 👋
 
 **Desenvolvedor Full Stack** e professor de Matemática.
+Sócio-diretor da [CRV Soluções em T.I](https://crvsolucoesti.com/#projetos).
 Desenvolvo sistemas, principalmente para a área da saúde.
 
 ## Tecnologias
@@ -35,4 +36,6 @@ Servidor MCP para gerenciar tarefas do Habitica, com autenticação por token.
 `Node.js`
 
 ## Contato
-[LinkedIn](https://www.linkedin.com/in/gustavo-capalbo-dos-santos10/) · [WhatsApp (15) 99769-0179](https://wa.me/5515997690179)
+**Pessoal:** [LinkedIn](https://www.linkedin.com/in/gustavo-capalbo-dos-santos10/) · [WhatsApp (15) 99769-0179](https://wa.me/5515997690179)
+
+**CRV Soluções em T.I:** [Site](https://crvsolucoesti.com/#projetos) · [+55 15 99702-1387](tel:+5515997021387)
